@@ -1196,15 +1196,6 @@ button.announcement-banner-link-btn:hover {
 	border-bottom: none;
 }
 
-/* Compact action buttons inside settings rows */
-.settings-row .btn-primary,
-.settings-row .btn-secondary,
-.settings-row .btn-destructive {
-	padding: 4px 12px;
-	font-size: var(--font-size-sm, 12px);
-	white-space: nowrap;
-}
-
 /* Option group: joined segmented pills for small option sets */
 .option-group {
 	display: inline-flex;
@@ -1350,6 +1341,15 @@ button.announcement-banner-link-btn:hover {
 .btn-secondary:hover {
 	color: var(--spice-text);
 	border-color: var(--spice-text);
+}
+
+/* Compact action buttons inside settings rows */
+.settings-row .btn-primary,
+.settings-row .btn-secondary,
+.settings-row .btn-destructive {
+	padding: 4px 12px;
+	font-size: var(--font-size-sm, 12px);
+	white-space: nowrap;
 }
 
 /* Album art thumbnail */
